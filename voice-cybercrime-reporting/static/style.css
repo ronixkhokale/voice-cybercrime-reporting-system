@@ -1,0 +1,10 @@
+:root { font-family: system-ui, sans-serif; color: #172033; background: #eef2f7; }
+body { margin: 0; padding: 2rem 1rem; }
+.card { max-width: 700px; margin: auto; padding: 2rem; background: white; border-radius: 14px; box-shadow: 0 8px 30px #17203318; }
+label { display: block; font-weight: 700; margin: 1rem 0 .4rem; }
+textarea, input { width: 100%; box-sizing: border-box; padding: .75rem; border: 1px solid #c7cfdb; border-radius: 8px; }
+button { margin-top: 1rem; padding: .7rem 1rem; border: 0; border-radius: 8px; background: #2457d6; color: white; font-weight: 700; cursor: pointer; }
+.secondary { background: #44536b; }
+.notice { padding: .8rem; background: #fff7d6; border-radius: 8px; }
+.error { color: #a21d2b; font-weight: 700; }
+code { overflow-wrap: anywhere; }
